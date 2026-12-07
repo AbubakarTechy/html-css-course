@@ -8,6 +8,16 @@ Added a course progress checklist covering semantic HTML, CSS layout practice, r
 - [ ] Add descriptive text to meaningful images and accessible labels to controls.
 - [ ] Verify layouts at mobile, tablet, and desktop widths.
 - [ ] Check keyboard navigation, visible focus states, and color contrast.
-- [ ] Validate links, forms, and interactive states in the browser.
-- [ ] Optimize images and avoid loading unnecessary assets.
-- [ ] Update this guide when the project structure or features change.
+- [ ] Validate links, forms, and interactive examples.
+
+## Follow-up
+
+- Keep lesson examples small and focused.
+- Include expected outcomes for practice exercises.
+- Review code samples for consistency and clarity.
+
+## Review update — 2026-12-07
+
+- Check lesson examples against current semantic HTML practices.
+- Add responsive layout checks to relevant CSS exercises.
+- Keep practice instructions and expected outcomes easy to follow.
